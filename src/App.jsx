@@ -21,7 +21,7 @@ function App() {
         border: "2px solid gray",
         borderRadius: "10px",
         width: "fit-content",
-        fontSize: "34px",       // 👈 big font here
+        fontSize: "34px",       
         fontFamily: "Arial, sans-serif",
       }}
     >
